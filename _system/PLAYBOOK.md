@@ -39,3 +39,13 @@ Jam terbaik audiens (data Metricool): weekday 10.00, kedua 18.00. Hindari Sabtu�
 
 ## Setelah menjadwalkan
 - Catat setiap posting di `_system/content-log.md` (tanggal, pilar, topik, file) supaya topik tidak berulang terlalu cepat.
+
+## Story harian (mulai 1 Des 2026)
+- 1 story setiap hari (Senin–Minggu), terbit sekitar **18.40 WITA** oleh scheduled task harian "Story harian Enji Digital".
+- Story **tidak lewat Metricool** (supaya kuota 20 posting/bulan tetap untuk feed). Terbit langsung lewat **Zapier** Instagram for Business (`InstagramBusinessCLIAPI`, `_zap_raw_request`), IG user **@enjidigital = `17841462660586812`** (bukan akun creative):
+  POST `https://graph.facebook.com/v21.0/17841462660586812/media` body `{"image_url":"<raw GitHub>","media_type":"STORIES"}` → POST `/17841462660586812/media_publish` body `{"creation_id":"<id>"}`.
+- Ukuran 1080×1920, render dengan `_system/render_story.py`. Zona aman: teks penting tidak di 250 px teratas dan 300 px terbawah. Story tidak punya caption, jadi CTA (WA 0831-9941-4744) harus ada di gambar.
+- Isi story:
+  - **Hari ada feed (Sen, Rab, Kam, Jum):** mode `repost` — gambar feed hari itu + label "POSTINGAN BARU" (Kamis: setelah feed 18.00 terbit).
+  - **Selasa, Sabtu, Minggu:** story desain sendiri (mode `design`), bergiliran: tips singkat, "Tahukah Anda?", pengingat produk/layanan, FAQ, ajakan konsultasi. Hanya pakai fakta bisnis di atas; jangan mengarang klien, testimoni, angka, harga, promo, atau diskon.
+- Simpan di `YYYY-MM/story/YYYY-MM-DD-story-<slug>.png`, catat di `_system/story-log.md`.
