@@ -3,3 +3,4 @@
 | Tanggal | Jenis | Topik | File | Media ID |
 |---|---|---|---|---|
 | 2026-12-01 | design | Tahukah Anda? — Undangan Digital (rsv.enjidigital.com) | 2026-12/story/2026-12-01-story-undangan-digital.png | 17926430319507289 |
+| 2026-12-02 | repost | POSTINGAN BARU — Domain & Hosting (blocked: media_publish ditolak izin sesi otomatis; container 17990621106088687 belum terbit, owner sudah diberi tahu) | 2026-12/story/2026-12-02-story-domain-hosting.png | — |
