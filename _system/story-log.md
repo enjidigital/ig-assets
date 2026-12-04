@@ -5,3 +5,4 @@
 | 2026-12-01 | design | Tahukah Anda? — Undangan Digital (rsv.enjidigital.com) | 2026-12/story/2026-12-01-story-undangan-digital.png | 17926430319507289 |
 | 2026-12-02 | repost | POSTINGAN BARU — Domain & Hosting (blocked: media_publish ditolak izin sesi otomatis; container 17990621106088687 belum terbit, owner sudah diberi tahu) | 2026-12/story/2026-12-02-story-domain-hosting.png | — |
 | 2026-12-03 | repost | POSTINGAN BARU — 4 hal dicek sebelum musim liburan akhir tahun | 2026-12/story/2026-12-03-story-tips-high-season.png | 18088031495350275 |
+| 2026-12-04 | repost | POSTINGAN BARU — Usaha Anda yang mana? (jenis usaha → solusi) | 2026-12/story/2026-12-04-story-usaha-anda-yang-mana.png | 18121348172109148 |
