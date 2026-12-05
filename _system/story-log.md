@@ -6,3 +6,4 @@
 | 2026-12-02 | repost | POSTINGAN BARU — Domain & Hosting (blocked: media_publish ditolak izin sesi otomatis; container 17990621106088687 belum terbit, owner sudah diberi tahu) | 2026-12/story/2026-12-02-story-domain-hosting.png | — |
 | 2026-12-03 | repost | POSTINGAN BARU — 4 hal dicek sebelum musim liburan akhir tahun | 2026-12/story/2026-12-03-story-tips-high-season.png | 18088031495350275 |
 | 2026-12-04 | repost | POSTINGAN BARU — Usaha Anda yang mana? (jenis usaha → solusi) | 2026-12/story/2026-12-04-story-usaha-anda-yang-mana.png | 18121348172109148 |
+| 2026-12-05 | design | FAQ — perlu vendor beda-beda? Satu mitra untuk semua urusan digital | 2026-12/story/2026-12-05-story-faq-satu-mitra.png | 18129826636910445 |
