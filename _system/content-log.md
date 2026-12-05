@@ -30,3 +30,7 @@
 | 2026-12-02 10.00 | Layanan | Domain & Hosting — website butuh rumah & alamat | 2026-12/2026-12-02-domain-hosting.png |
 | 2026-12-03 18.00 | Edukasi | 4 hal dicek sebelum musim liburan akhir tahun | 2026-12/2026-12-03-tips-high-season.png |
 | 2026-12-04 10.00 | Brand | Usaha Anda yang mana? (jenis usaha → solusi) | 2026-12/2026-12-04-usaha-anda-yang-mana.png |
+| 2026-12-07 10.00 | Produk | E-PoS — pelanggan ramai, kasir kewalahan? (stok otomatis, Juwel Caffee) | 2026-12/2026-12-07-epos-saat-ramai.png |
+| 2026-12-09 10.00 | Layanan | CCTV — libur akhir tahun, usaha tetap terpantau dari HP | 2026-12/2026-12-09-cctv-libur.png |
+| 2026-12-10 18.00 | Edukasi | 4 tips usaha mudah ditemukan di Google Maps | 2026-12/2026-12-10-tips-google-maps.png |
+| 2026-12-11 10.00 | Brand | Sebelum vs sesudah #TerimaBeres (masalah → solusi) | 2026-12/2026-12-11-sebelum-sesudah.png |
