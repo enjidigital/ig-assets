@@ -9,3 +9,4 @@
 | 2026-12-05 | design | FAQ — perlu vendor beda-beda? Satu mitra untuk semua urusan digital | 2026-12/story/2026-12-05-story-faq-satu-mitra.png | 18129826636910445 |
 | 2026-12-06 | design | Tips singkat — laptop usaha mulai lemot? 3 hal dicek + upgrade/rakit PC & laptop | 2026-12/story/2026-12-06-story-tips-laptop-lemot.png | 18117394316175663 |
 | 2026-12-07 | repost | POSTINGAN BARU — E-PoS: pelanggan ramai, kasir kewalahan? | 2026-12/story/2026-12-07-story-epos-saat-ramai.png | 17958966534039685 |
+| 2026-12-08 | design | Pengingat produk — E-Shop: mau jualan online sendiri? (toko online multi-store) | 2026-12/story/2026-12-08-story-eshop-online.png | 17994742668110334 |
