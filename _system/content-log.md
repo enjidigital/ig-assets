@@ -34,3 +34,7 @@
 | 2026-12-09 10.00 | Layanan | CCTV — libur akhir tahun, usaha tetap terpantau dari HP | 2026-12/2026-12-09-cctv-libur.png |
 | 2026-12-10 18.00 | Edukasi | 4 tips usaha mudah ditemukan di Google Maps | 2026-12/2026-12-10-tips-google-maps.png |
 | 2026-12-11 10.00 | Brand | Sebelum vs sesudah #TerimaBeres (masalah → solusi) | 2026-12/2026-12-11-sebelum-sesudah.png |
+| 2026-12-14 10.00 | Produk | Undangan Digital — ada acara di awal tahun? (WA, RSVP, lokasi, ucapan) | 2026-12/2026-12-14-undangan-digital-awal-tahun.png |
+| 2026-12-16 10.00 | Layanan | Jaringan internet — pisahkan WiFi tamu & WiFi usaha | 2026-12/2026-12-16-wifi-tamu-terpisah.png |
+| 2026-12-17 18.00 | Edukasi | 4 hal dicek sebelum tutup tahun | 2026-12/2026-12-17-tips-tutup-tahun.png |
+| 2026-12-18 10.00 | Brand | Resolusi usaha 2027 — checklist target digital + ajakan konsultasi | 2026-12/2026-12-18-resolusi-digital-2027.png |
