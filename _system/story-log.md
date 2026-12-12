@@ -13,3 +13,4 @@
 | 2026-12-09 | repost | POSTINGAN BARU — CCTV: libur akhir tahun, usaha tetap terpantau dari HP | 2026-12/story/2026-12-09-story-cctv-libur.png | 18113895482633013 |
 | 2026-12-10 | repost | POSTINGAN BARU — 4 tips usaha mudah ditemukan di Google Maps | 2026-12/story/2026-12-10-story-tips-google-maps.png | 18005209737039880 |
 | 2026-12-11 | repost | POSTINGAN BARU — Sebelum vs sesudah #TerimaBeres (masalah → solusi) | 2026-12/story/2026-12-11-story-sebelum-sesudah.png | 18433125931152293 |
+| 2026-12-12 | design | Tahukah Anda? — tamu bisa booking langsung di website (PMS Hotel + Booking Engine) | 2026-12/story/2026-12-12-story-booking-engine-hotel.png | 18488175757116937 |
