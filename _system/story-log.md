@@ -15,3 +15,4 @@
 | 2026-12-11 | repost | POSTINGAN BARU — Sebelum vs sesudah #TerimaBeres (masalah → solusi) | 2026-12/story/2026-12-11-story-sebelum-sesudah.png | 18433125931152293 |
 | 2026-12-12 | design | Tahukah Anda? — tamu bisa booking langsung di website (PMS Hotel + Booking Engine) | 2026-12/story/2026-12-12-story-booking-engine-hotel.png | 18488175757116937 |
 | 2026-12-13 | design | Ajakan konsultasi — bingung mulai dari mana? (sistem usaha, website & SEO, CCTV & jaringan) | 2026-12/story/2026-12-13-story-konsultasi-mulai-dari-mana.png | 17916405861583932 |
+| 2026-12-14 | repost | POSTINGAN BARU — Undangan Digital: ada acara di awal tahun? (WA, RSVP, lokasi, ucapan) | 2026-12/story/2026-12-14-story-undangan-digital-awal-tahun.png | 18115666964140802 |
