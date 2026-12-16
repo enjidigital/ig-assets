@@ -17,3 +17,4 @@
 | 2026-12-13 | design | Ajakan konsultasi — bingung mulai dari mana? (sistem usaha, website & SEO, CCTV & jaringan) | 2026-12/story/2026-12-13-story-konsultasi-mulai-dari-mana.png | 17916405861583932 |
 | 2026-12-14 | repost | POSTINGAN BARU — Undangan Digital: ada acara di awal tahun? (WA, RSVP, lokasi, ucapan) | 2026-12/story/2026-12-14-story-undangan-digital-awal-tahun.png | 18115666964140802 |
 | 2026-12-15 | design | FAQ — booking spa masih dicatat manual? (sistem booking spa) | 2026-12/story/2026-12-15-story-faq-booking-spa.png | 18086819807349619 |
+| 2026-12-16 | repost | POSTINGAN BARU — Jaringan internet: pisahkan WiFi tamu & WiFi usaha | 2026-12/story/2026-12-16-story-wifi-tamu-terpisah.png | 18107284577543639 |
