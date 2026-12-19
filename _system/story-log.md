@@ -20,3 +20,4 @@
 | 2026-12-16 | repost | POSTINGAN BARU — Jaringan internet: pisahkan WiFi tamu & WiFi usaha | 2026-12/story/2026-12-16-story-wifi-tamu-terpisah.png | 18107284577543639 |
 | 2026-12-17 | repost | POSTINGAN BARU — 4 hal dicek sebelum tutup tahun | 2026-12/story/2026-12-17-story-tips-tutup-tahun.png | 18140204179738159 |
 | 2026-12-18 | repost | POSTINGAN BARU — Resolusi usaha 2027 (checklist target digital) | 2026-12/story/2026-12-18-story-resolusi-digital-2027.png | 18043292900845460 |
+| 2026-12-19 | design | Pengingat layanan — promosi usaha butuh konten menarik? (desain grafis, foto & video) | 2026-12/story/2026-12-19-story-konten-desain-foto-video.png | 18145545535627390 |
