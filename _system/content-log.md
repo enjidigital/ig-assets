@@ -38,3 +38,7 @@
 | 2026-12-16 10.00 | Layanan | Jaringan internet — pisahkan WiFi tamu & WiFi usaha | 2026-12/2026-12-16-wifi-tamu-terpisah.png |
 | 2026-12-17 18.00 | Edukasi | 4 hal dicek sebelum tutup tahun | 2026-12/2026-12-17-tips-tutup-tahun.png |
 | 2026-12-18 10.00 | Brand | Resolusi usaha 2027 — checklist target digital + ajakan konsultasi | 2026-12/2026-12-18-resolusi-digital-2027.png |
+| 2026-12-21 10.00 | Produk | E-Shop — tahun baru, toko online sendiri (katalog, multi-store, pesanan tercatat) | 2026-12/2026-12-21-eshop-tahun-baru.png |
+| 2026-12-23 10.00 | Layanan | PC & Laptop — laptop kantor siap kerja di 2027? (rakit, upgrade, konsultasi) | 2026-12/2026-12-23-pc-laptop-2027.png |
+| 2026-12-24 18.00 | Edukasi | 4 tips Instagram usaha tetap konsisten | 2026-12/2026-12-24-tips-konsisten-instagram.png |
+| 2026-12-25 10.00 | Brand | Ucapan Selamat Hari Natal & Tahun Baru 2027 + terima kasih 2026 | 2026-12/2026-12-25-selamat-natal.png |
