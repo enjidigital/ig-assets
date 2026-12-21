@@ -22,3 +22,4 @@
 | 2026-12-18 | repost | POSTINGAN BARU — Resolusi usaha 2027 (checklist target digital) | 2026-12/story/2026-12-18-story-resolusi-digital-2027.png | 18043292900845460 |
 | 2026-12-19 | design | Pengingat layanan — promosi usaha butuh konten menarik? (desain grafis, foto & video) | 2026-12/story/2026-12-19-story-konten-desain-foto-video.png | 18145545535627390 |
 | 2026-12-20 | design | Tips singkat — 3 hal wajib ada di website usaha (tombol WA, lokasi & jam buka, produk/layanan jelas) + website & SEO | 2026-12/story/2026-12-20-story-tips-website-usaha.png | 17925236421243352 |
+| 2026-12-21 | repost | POSTINGAN BARU — E-Shop: tahun baru, toko online sendiri (katalog, multi-store, pesanan tercatat) | 2026-12/story/2026-12-21-story-eshop-tahun-baru.png | 18079356095751425 |
