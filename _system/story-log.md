@@ -26,3 +26,4 @@
 | 2026-12-22 | design | Tahukah Anda? — usaha tour di Bali bisa punya website travel sendiri (E-Tour + SEO + domain & hosting) | 2026-12/story/2026-12-22-story-etour-website-travel.png | 18103991939102368 |
 | 2026-12-23 | repost | POSTINGAN BARU — PC & Laptop: laptop kantor siap kerja di 2027? (rakit, upgrade, konsultasi) | 2026-12/story/2026-12-23-story-pc-laptop-2027.png | 17933605188184284 |
 | 2026-12-24 | repost | POSTINGAN BARU — 4 tips Instagram usaha tetap konsisten (jadwal, tema harian, buat sekaligus, cek insight) | 2026-12/story/2026-12-24-story-tips-konsisten-instagram.png | 17970903230981746 |
+| 2026-12-25 | repost | POSTINGAN BARU — Ucapan Selamat Hari Natal & Tahun Baru 2027 + terima kasih 2026 | 2026-12/story/2026-12-25-story-selamat-natal.png | 17963682591321077 |
