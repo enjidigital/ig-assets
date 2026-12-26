@@ -42,3 +42,7 @@
 | 2026-12-23 10.00 | Layanan | PC & Laptop — laptop kantor siap kerja di 2027? (rakit, upgrade, konsultasi) | 2026-12/2026-12-23-pc-laptop-2027.png |
 | 2026-12-24 18.00 | Edukasi | 4 tips Instagram usaha tetap konsisten | 2026-12/2026-12-24-tips-konsisten-instagram.png |
 | 2026-12-25 10.00 | Brand | Ucapan Selamat Hari Natal & Tahun Baru 2027 + terima kasih 2026 | 2026-12/2026-12-25-selamat-natal.png |
+| 2026-12-28 10.00 | Produk | Sistem Keuangan — tahun baru, catatan keuangan baru (buku tulis 2026 vs sistem 2027) | 2026-12/2026-12-28-sistem-keuangan-tahun-baru.png |
+| 2026-12-30 10.00 | Layanan | Website & SEO — website usaha sudah siap sambut 2027? (HP, info terbaru, SEO, domain & hosting) | 2026-12/2026-12-30-website-siap-2027.png |
+| 2026-12-31 18.00 | Edukasi | 4 tips bikin pelanggan datang lagi | 2026-12/2026-12-31-tips-pelanggan-datang-lagi.png |
+| 2027-01-01 10.00 | Brand | Selamat Tahun Baru 2027 + satu mitra teknologi + ajakan ngobrol | 2027-01/2027-01-01-selamat-tahun-baru-2027.png |
