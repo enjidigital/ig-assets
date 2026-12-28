@@ -29,3 +29,4 @@
 | 2026-12-25 | repost | POSTINGAN BARU — Ucapan Selamat Hari Natal & Tahun Baru 2027 + terima kasih 2026 | 2026-12/story/2026-12-25-story-selamat-natal.png | 17963682591321077 |
 | 2026-12-26 | design | FAQ — keuangan usaha masih dicatat di buku? (sistem keuangan, mulai 2027 lebih tertib) | 2026-12/story/2026-12-26-story-faq-sistem-keuangan.png | 17961254340298574 |
 | 2026-12-27 | design | Pengingat produk — E-PoS: kafe ramai, kasir tetap tenang (pesanan tercatat, siap musim liburan, Juwel Caffee) | 2026-12/story/2026-12-27-story-epos-kafe-ramai.png | 17971233911979845 |
+| 2026-12-28 | repost | POSTINGAN BARU — Sistem Keuangan: tahun baru, catatan keuangan baru (buku tulis 2026 vs sistem 2027) | 2026-12/story/2026-12-28-story-sistem-keuangan-tahun-baru.png | 18119316680171574 |
