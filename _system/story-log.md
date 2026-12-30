@@ -31,3 +31,4 @@
 | 2026-12-27 | design | Pengingat produk — E-PoS: kafe ramai, kasir tetap tenang (pesanan tercatat, siap musim liburan, Juwel Caffee) | 2026-12/story/2026-12-27-story-epos-kafe-ramai.png | 17971233911979845 |
 | 2026-12-28 | repost | POSTINGAN BARU — Sistem Keuangan: tahun baru, catatan keuangan baru (buku tulis 2026 vs sistem 2027) | 2026-12/story/2026-12-28-story-sistem-keuangan-tahun-baru.png | 18119316680171574 |
 | 2026-12-29 | design | Ajakan konsultasi — rencana usaha 2027 sudah siap? (3 langkah: chat WA, ceritakan usaha, solusi yang pas) | 2026-12/story/2026-12-29-story-konsultasi-rencana-2027.png | 18100644905655246 |
+| 2026-12-30 | repost | POSTINGAN BARU — Website & SEO: website usaha sudah siap sambut 2027? (HP, info terbaru, SEO, domain & hosting) | 2026-12/story/2026-12-30-story-website-siap-2027.png | 18221515654359175 |
