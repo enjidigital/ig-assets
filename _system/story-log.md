@@ -34,3 +34,4 @@
 | 2026-12-30 | repost | POSTINGAN BARU — Website & SEO: website usaha sudah siap sambut 2027? (HP, info terbaru, SEO, domain & hosting) | 2026-12/story/2026-12-30-story-website-siap-2027.png | 18221515654359175 |
 | 2026-12-31 | repost | POSTINGAN BARU — 4 tips bikin pelanggan datang lagi (simpan kontak, kabari secukupnya, minta & balas ulasan, jaga pelayanan) | 2026-12/story/2026-12-31-story-tips-pelanggan-datang-lagi.png | 18115964765266426 |
 | 2027-01-01 | repost | POSTINGAN BARU — Selamat Tahun Baru 2027 + satu mitra teknologi + ajakan ngobrol | 2027-01/story/2027-01-01-story-selamat-tahun-baru-2027.png | 18115303886573320 |
+| 2027-01-02 | design | Tahukah Anda? — undangan acara cukup kirim lewat WhatsApp (Undangan Digital: RSVP, lokasi, ucapan & doa, rsv.enjidigital.com) | 2027-01/story/2027-01-02-story-tahukah-undangan-digital.png | 18104753381692002 |
