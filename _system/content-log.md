@@ -46,3 +46,7 @@
 | 2026-12-30 10.00 | Layanan | Website & SEO — website usaha sudah siap sambut 2027? (HP, info terbaru, SEO, domain & hosting) | 2026-12/2026-12-30-website-siap-2027.png |
 | 2026-12-31 18.00 | Edukasi | 4 tips bikin pelanggan datang lagi | 2026-12/2026-12-31-tips-pelanggan-datang-lagi.png |
 | 2027-01-01 10.00 | Brand | Selamat Tahun Baru 2027 + satu mitra teknologi + ajakan ngobrol | 2027-01/2027-01-01-selamat-tahun-baru-2027.png |
+| 2027-01-04 10.00 | Produk | E-Tour — tamu cari tour di HP, paket Anda ada? (website travel atas nama usaha) | 2027-01/2027-01-04-etour-paket-online.png |
+| 2027-01-06 10.00 | Layanan | Desain, foto & video — tahun baru, tampilan usaha juga baru? | 2027-01/2027-01-06-desain-tahun-baru.png |
+| 2027-01-07 18.00 | Edukasi | 4 tips profil Instagram usaha lebih meyakinkan | 2027-01/2027-01-07-tips-profil-instagram.png |
+| 2027-01-08 10.00 | Brand | Rencana digital 2027 mulai dari satu chat (3 langkah konsultasi) | 2027-01/2027-01-08-mulai-dari-satu-chat.png |
